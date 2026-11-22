@@ -1,4 +1,4 @@
-# Mise à jour des cartes One Piece — 2026-11-15 14:39 UTC
+# Mise à jour des cartes One Piece — 2026-11-22 15:12 UTC
 
 | | |
 |---|---|
