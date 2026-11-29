@@ -1,4 +1,4 @@
-# Mise à jour des cartes One Piece — 2026-11-22 15:12 UTC
+# Mise à jour des cartes One Piece — 2026-11-29 16:09 UTC
 
 | | |
 |---|---|
@@ -10,17 +10,15 @@
 | Nouvelles cartes | 0 |
 | Cartes disparues de l'API (conservées) | 0 |
 | Cartes ignorées faute d'image | 142 |
-| Sous-types différents | 202 (dont 54 cités dans les textes de cartes, 62 déduits) |
+| Sous-types différents | 193 (dont 54 cités dans les textes de cartes, 64 déduits) |
 | ❌ Erreurs | 0 |
-| ⚠️ Avertissements | 33 |
+| ⚠️ Avertissements | 31 |
 
-## ⚠️ Avertissements (33)
+## ⚠️ Avertissements (31)
 
-### Sous-types peut-être collés (ajoute la partie manquante dans EXTRA_SUBTYPES, ou la valeur dans KEEP_WHOLE si elle est correcte) — 9
+### Sous-types peut-être collés (ajoute la partie manquante dans EXTRA_SUBTYPES, ou la valeur dans KEEP_WHOLE si elle est correcte) — 7
 
-- `Land of Wano Kouzuki Clan` — 
 - `Giant New Giant Pirate Crew` — 
-- `Fallen Monk Pirates Supernovas` — 
 - `Impel Down Jailer Beast` — 
 - `Fish-Man/New Fish-Man Pirates` — 
 - `New Fish-Man Pirates` — 
@@ -61,7 +59,7 @@
 - `Promos` — 137 carte(s) : OP07-037, ST11-004, OP02-022_pr1, OP07-076, OP05-037_pr1, P-700, OP09-081, OP01-001, OP09-001, OP10-042, P-011_pr1, ST13-002_pr1, ST13-003, P-035, ST19-002…
 - `DON!!` — 4 carte(s) : don_132, don_169, don_181, don_185
 
-## 🧩 Sous-types déduits (62)
+## 🧩 Sous-types déduits (64)
 
 Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-types connus. À mettre dans KEEP_WHOLE si un découpage est faux.
 
@@ -81,12 +79,12 @@ Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-ty
 - **Galley-La Company** — ex : `Galley-La Company Water Seven`
 - **Giant** — ex : `Giant World Government`, `Animal Kingdom Pirates Giant`, `Giant Revolutionary Army`
 - **Kingdom of Prodence** — ex : `Dressrosa Kingdom of Prodence`
-- **Grantesoro** — ex : `FILM Grantesoro`, `Film Grantesoro`
+- **Grantesoro** — ex : `FILM Grantesoro`
 - **Jaya** — ex : `Sky Island Shandian Warrior Jaya`, `Animal Sky Island Jaya`, `Monkey Mountain Alliance Jaya`
 - **Seraphim** — ex : `Egghead Seraphim`
 - **Lunarian** — ex : `Animal Kingdom Pirates Lunarian`, `Lunarian Animal Kingdom Pirates`
 - **Alvida Pirates** — ex : `East Blue Alvida Pirates`
-- **Allies** — ex : `Whitebeard Pirates Allies`, `Giant Whitebeard Pirates Allies`, `Red-Haired Pirates Allies`
+- **Allies** — ex : `Whitebeard Pirates Allies`, `Red-Haired Pirates Allies`, `Giant / Whitebeard Pirates Allies`
 - **Muggy Kingdom** — ex : `Thriller Bark Pirates Muggy Kingdom`, `Thriller Bark Pirates ODYSSEY Muggy Kingdom`, `The Seven Warlords of the Sea Muggy Kingdom`
 - **Brownbeard Pirates** — ex : `Punk Hazard Brownbeard Pirates`
 - **New Fish-Man Pirates** — ex : `Fish-Man New Fish-Man Pirates`, `Fish-Man Merfolk New Fish-Man Pirates`
@@ -106,13 +104,15 @@ Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-ty
 - **Island/Supernovas/Straw Hat Crew** — ex : `Fish-Man Island/Supernovas/Straw Hat Crew`
 - **Hot Springs Island** — ex : `Alabasta Hot Springs Island`
 - **Mogaro Kingdom** — ex : `Dressrosa Mogaro Kingdom`
-- **Smile** — ex : `Animal Kingdom Pirates Smile`
 - **Jellyfish Pirates** — ex : `Film Jellyfish Pirates`
+- **Kouzuki Clan** — ex : `Land of Wano Kouzuki Clan`, `Land of Wano / Kouzuki Clan`
 - **Former** — ex : `Former Whitebeard Pirates`, `Former Navy`, `Former Roger Pirates`
 - **Botanist** — ex : `Jaya Botanist`
 - **Peachbeard Pirates** — ex : `Peachbeard Pirates Blackbeard Pirates Allies`
 - **New Giant Pirates** — ex : `Giant Dressrosa New Giant Pirates`, `Giant Elbaph New Giant Pirates`, `Giant New Giant Pirates`
 - **Pirates** — ex : `Giant Elbaph Giant Pirates`, `Barto Club Pirates`
+- **/** — ex : `/ Straw Hat Crew`, `Animal /`, `/ Supernovas`
+- **Fallen Monk** — ex : `Fallen Monk Pirates Supernovas`, `Fallen Monk Pirates /`
 - **Goa Kingdom Bluejam** — ex : `Goa Kingdom Bluejam Pirates`
 - **The Four Emperors/Big Mom** — ex : `The Four Emperors/Big Mom Pirates`
 - **The Four Emperors/Animal Kingdom** — ex : `The Four Emperors/Animal Kingdom Pirates`
@@ -121,9 +121,9 @@ Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-ty
 - **The Seven Warlords of the Sea/Heart** — ex : `The Seven Warlords of the Sea/Heart Pirates`
 - **The Seven Warlords of the Sea/Kuja** — ex : `The Seven Warlords of the Sea/Kuja Pirates`
 - **The Moon Space** — ex : `The Moon Space Pirates`
-- **ODYSSEY/Muggy Kingdom/Thriller Bark** — ex : `ODYSSEY/Muggy Kingdom/Thriller Bark Pirates`
-- **Supernovas/Fallen Monk** — ex : `Supernovas/Fallen Monk Pirates`
 - **Black Cat** — ex : `Black Cat Pirates`
 - **The Sun** — ex : `The Sun Pirates`
 - **Golden Lion** — ex : `Golden Lion Pirates`
 - **King of the** — ex : `King of the Pirates`
+- **Hawkins \** — ex : `Hawkins \ Pirates`
+- **Smile** — ex : `/ Smile`

@@ -5425,7 +5425,9 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Supernovas",
+      "/",
       "Barto Club"
     ],
     "power": 3000,
@@ -5558,7 +5560,9 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "The Seven Warlords of the Sea",
+      "/",
       "The Sun",
       "Pirates"
     ],
@@ -6221,6 +6225,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 12000,
@@ -7141,6 +7146,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -7191,6 +7197,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -7241,6 +7248,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -7291,6 +7299,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -7366,6 +7375,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 10000,
@@ -7536,7 +7546,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 8000,
     "set": "One Piece Promotion Cards"
@@ -7560,7 +7571,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 8000,
     "set": "One Piece Promotion Cards"
@@ -7584,7 +7596,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 8000,
     "set": "One Piece Promotion Cards"
@@ -9126,6 +9139,7 @@
     ],
     "subtypes": [
       "Bonney Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 6000,
@@ -9252,6 +9266,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -9747,7 +9762,9 @@
       "Red"
     ],
     "subtypes": [
-      "Animal/Straw Hat Crew"
+      "Animal",
+      "/",
+      "Straw Hat Crew"
     ],
     "power": 5000,
     "set": "Starter Deck 31: RED Monkey.D.Luffy"
@@ -10675,7 +10692,8 @@
       "Red"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 5000,
     "life": 4,
@@ -10701,7 +10719,8 @@
       "Red"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 5000,
     "life": 4,
@@ -10727,7 +10746,8 @@
       "Red"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 5000,
     "life": 4,
@@ -11449,7 +11469,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Extra Booster: Memorial Collection"
@@ -11473,7 +11494,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Extra Booster: Memorial Collection"
@@ -11623,6 +11645,7 @@
     ],
     "subtypes": [
       "On-Air Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 1000,
@@ -16634,7 +16657,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Extra Booster: One Piece Heroines Edition"
@@ -18881,7 +18905,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "The Azure Sea's Seven"
@@ -19277,7 +19302,9 @@
       "Blue"
     ],
     "subtypes": [
-      "Egghead/Navy"
+      "Egghead",
+      "/",
+      "Navy"
     ],
     "power": 6000,
     "set": "Starter Deck 33: BLUE Kuzan"
@@ -24693,7 +24720,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 5000,
     "life": 5,
@@ -24718,7 +24746,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 5000,
     "life": 5,
@@ -25479,7 +25508,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Romance Dawn"
@@ -25503,7 +25533,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Premium Booster - The Best"
@@ -25527,7 +25558,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Premium Booster - The Best"
@@ -25551,7 +25583,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "One Piece Promotion Cards"
@@ -25575,7 +25608,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "One Piece Promotion Cards"
@@ -25623,7 +25657,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Romance Dawn"
@@ -26318,7 +26353,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Romance Dawn"
@@ -26342,7 +26378,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Premium Booster - The Best - Vol. 2"
@@ -26366,7 +26403,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Premium Booster - The Best - Vol. 2"
@@ -26415,7 +26453,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Romance Dawn"
@@ -26439,7 +26478,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "One Piece Promotion Cards"
@@ -26565,6 +26605,7 @@
     ],
     "subtypes": [
       "Donquixote Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 5000,
@@ -27192,6 +27233,7 @@
     ],
     "subtypes": [
       "Donquixote Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 4000,
@@ -31027,7 +31069,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 8000,
     "set": "Paramount War"
@@ -31051,7 +31094,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 8000,
     "set": "Paramount War"
@@ -31075,7 +31119,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Paramount War"
@@ -31099,7 +31144,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Paramount War"
@@ -31823,7 +31869,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Paramount War"
@@ -32230,6 +32277,7 @@
     ],
     "subtypes": [
       "The Seven Warlords of the Sea",
+      "/",
       "Thriller Bark Pirates"
     ],
     "power": 6000,
@@ -32329,6 +32377,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 3000,
@@ -34980,6 +35029,7 @@
     ],
     "subtypes": [
       "Donquixote Pirates",
+      "/",
       "Navy"
     ],
     "power": 2000,
@@ -35030,6 +35080,7 @@
     ],
     "subtypes": [
       "Giant",
+      "/",
       "Navy"
     ],
     "power": 6000,
@@ -35831,6 +35882,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 2000,
@@ -36126,6 +36178,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 5000,
@@ -39670,6 +39723,7 @@
     ],
     "subtypes": [
       "Donquixote Pirates",
+      "/",
       "Navy"
     ],
     "power": 5000,
@@ -43524,6 +43578,7 @@
     ],
     "subtypes": [
       "Alabasta",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 0,
@@ -47448,7 +47503,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Kingdoms of Intrigue"
@@ -47979,7 +48035,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Kingdoms of Intrigue"
@@ -51516,6 +51573,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 6000,
@@ -51541,6 +51599,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 6000,
@@ -52359,7 +52418,9 @@
     "colors": [
       "Purple"
     ],
-    "subtypes": [],
+    "subtypes": [
+      "Land of Wano"
+    ],
     "power": 0,
     "set": "Starter Deck 18: PURPLE Monkey.D.Luffy"
   },
@@ -60736,7 +60797,9 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Minks",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 5000,
@@ -61029,7 +61092,9 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 5000,
@@ -61105,6 +61170,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 6000,
@@ -61154,7 +61220,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Wings of the Captain"
@@ -61178,7 +61245,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Wings of the Captain"
@@ -61202,7 +61270,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Premium Booster - The Best"
@@ -61250,7 +61319,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "Wings of the Captain"
@@ -61274,7 +61344,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "Wings of the Captain"
@@ -61298,7 +61369,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "Premium Booster - The Best - Vol. 2"
@@ -61322,7 +61394,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 2000,
     "set": "Wings of the Captain"
@@ -61372,6 +61445,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 6000,
@@ -61655,7 +61729,9 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Minks",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 5000,
@@ -61731,6 +61807,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 4000,
@@ -63030,6 +63107,7 @@
     ],
     "subtypes": [
       "Bonney Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -63081,7 +63159,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "500 Years in the Future"
@@ -63105,7 +63185,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "Royal Blood"
@@ -63129,7 +63211,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "Premium Booster - The Best - Vol. 2"
@@ -63153,7 +63237,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "One Piece Promotion Cards"
@@ -63177,7 +63263,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "One Piece Promotion Cards"
@@ -63201,7 +63289,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "One Piece Promotion Cards"
@@ -63225,7 +63315,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "One Piece Promotion Cards"
@@ -63249,7 +63341,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "One Piece Promotion Cards"
@@ -63273,7 +63367,10 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "/",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "Starter Deck 24: GREEN Jewelry Bonney"
@@ -63297,7 +63394,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "Premium Booster - The Best - Vol. 2"
@@ -63321,7 +63420,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 5000,
     "set": "One Piece Promotion Cards"
@@ -63419,6 +63520,7 @@
     ],
     "subtypes": [
       "Caribou Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -63493,6 +63595,7 @@
     ],
     "subtypes": [
       "Caribou Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 3000,
@@ -63793,6 +63896,7 @@
     ],
     "subtypes": [
       "Supernovas",
+      "/",
       "Barto Club"
     ],
     "power": 4000,
@@ -63919,6 +64023,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 6000,
@@ -63969,6 +64074,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 2000,
@@ -63993,7 +64099,9 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 0,
     "set": "500 Years in the Future"
@@ -64042,7 +64150,9 @@
       "Green"
     ],
     "subtypes": [
-      "Supernovas/Straw Hat Crew"
+      "Supernovas",
+      "/",
+      "Straw Hat Crew"
     ],
     "power": 0,
     "set": "Starter Deck 24: GREEN Jewelry Bonney"
@@ -64090,7 +64200,11 @@
     "colors": [
       "Green"
     ],
-    "subtypes": [],
+    "subtypes": [
+      "Supernovas",
+      "/",
+      "Bonney Pirates"
+    ],
     "power": 0,
     "set": "Starter Deck 24: GREEN Jewelry Bonney"
   },
@@ -72986,6 +73100,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 5000,
@@ -73887,6 +74002,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 4000,
@@ -74343,7 +74459,11 @@
     "colors": [
       "Red"
     ],
-    "subtypes": [],
+    "subtypes": [
+      "The Four Emperors",
+      "/",
+      "Red-Haired Pirates"
+    ],
     "power": 0,
     "set": "Starter Deck 23: RED Shanks"
   },
@@ -75047,6 +75167,7 @@
     ],
     "subtypes": [
       "Whitebeard Pirates",
+      "/",
       "ODYSSEY"
     ],
     "power": 5000,
@@ -75375,6 +75496,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Cross Guild"
     ],
     "power": 5000,
@@ -75991,6 +76113,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Cross Guild"
     ],
     "power": 12000,
@@ -76113,6 +76236,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Cross Guild"
     ],
     "power": 2000,
@@ -76165,6 +76289,7 @@
     "subtypes": [
       "Former",
       "Baroque Works",
+      "/",
       "Cross Guild"
     ],
     "power": 7000,
@@ -76243,6 +76368,7 @@
     "subtypes": [
       "Former",
       "Baroque Works",
+      "/",
       "Cross Guild"
     ],
     "power": 2000,
@@ -76520,6 +76646,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 5000,
@@ -78155,6 +78282,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Blackbeard Pirates"
     ],
     "power": 0,
@@ -80806,7 +80934,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "Kouzuki Clan",
       "Punk Hazard"
     ],
     "power": 1000,
@@ -80831,7 +80960,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "Kouzuki Clan",
       "Punk Hazard"
     ],
     "power": 1000,
@@ -81207,8 +81337,11 @@
       "Green"
     ],
     "subtypes": [
-      "ODYSSEY/Muggy Kingdom/Thriller Bark",
-      "Pirates"
+      "ODYSSEY",
+      "/",
+      "Muggy Kingdom",
+      "/",
+      "Thriller Bark Pirates"
     ],
     "power": 5000,
     "set": "Starter Deck 32: GREEN Roronoa Zoro"
@@ -82920,7 +83053,8 @@
       "Black"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "Kouzuki Clan",
       "Dressrosa"
     ],
     "power": 0,
@@ -82971,6 +83105,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Giant"
     ],
     "power": 7000,
@@ -83595,6 +83730,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -83644,7 +83780,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 7000,
     "set": "Royal Blood"
@@ -83668,7 +83806,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Supernovas/Fallen Monk",
+      "Supernovas",
+      "/",
+      "Fallen Monk",
       "Pirates"
     ],
     "power": 7000,
@@ -84045,6 +84185,7 @@
     ],
     "subtypes": [
       "Hawkins Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -84269,6 +84410,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 2000,
@@ -84547,7 +84689,11 @@
       "Yellow"
     ],
     "subtypes": [
-      "Supernovas/Navy/Drake Pirates"
+      "Supernovas",
+      "/",
+      "Navy",
+      "/",
+      "Drake Pirates"
     ],
     "power": 3000,
     "set": "Starter Deck 36: YELLOW Eustass\"Captain\"Kid"
@@ -87914,8 +88060,9 @@
       "Purple"
     ],
     "subtypes": [
-      "The Four Emperors/Big Mom",
-      "Pirates"
+      "The Four Emperors",
+      "/",
+      "Big Mom Pirates"
     ],
     "power": 0,
     "set": "Starter Deck 34: PURPLE Charlotte Katakuri"
@@ -89269,7 +89416,8 @@
       "Red"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "Kouzuki Clan",
       "Roger Pirates"
     ],
     "power": 3000,
@@ -89857,6 +90005,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -89958,7 +90107,11 @@
       "Green"
     ],
     "subtypes": [
-      "Fish-Man/Land of Wano/The Akazaya Nine"
+      "Fish-Man",
+      "/",
+      "Land of Wano",
+      "/",
+      "The Akazaya Nine"
     ],
     "power": 6000,
     "set": "Starter Deck 32: GREEN Roronoa Zoro"
@@ -90082,7 +90235,9 @@
       "Green"
     ],
     "subtypes": [
-      "East Blue/Frost Moon Village"
+      "East Blue",
+      "/",
+      "Frost Moon Village"
     ],
     "power": 1000,
     "set": "Starter Deck 32: GREEN Roronoa Zoro"
@@ -90131,7 +90286,9 @@
       "Green"
     ],
     "subtypes": [
-      "East Blue/Frost Moon Village"
+      "East Blue",
+      "/",
+      "Frost Moon Village"
     ],
     "power": 1000,
     "set": "Starter Deck 32: GREEN Roronoa Zoro"
@@ -90179,7 +90336,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Legacy of the Master"
@@ -90404,6 +90562,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "East Blue"
     ],
     "power": 7000,
@@ -91071,7 +91230,9 @@
       "Blue"
     ],
     "subtypes": [
-      "FILM/Navy"
+      "FILM",
+      "/",
+      "Navy"
     ],
     "power": 5000,
     "set": "Starter Deck 33: BLUE Kuzan"
@@ -91218,7 +91379,11 @@
       "Blue"
     ],
     "subtypes": [
-      "Giant/Ohara/Navy"
+      "Giant",
+      "/",
+      "Ohara",
+      "/",
+      "Navy"
     ],
     "power": 7000,
     "set": "Starter Deck 33: BLUE Kuzan"
@@ -92820,7 +92985,9 @@
       "Black"
     ],
     "subtypes": [
-      "Giant/Revolutionary Army"
+      "Giant",
+      "/",
+      "Revolutionary Army"
     ],
     "power": 5000,
     "set": "Starter Deck 35: RED/BLACK Sabo"
@@ -93040,7 +93207,9 @@
       "Black"
     ],
     "subtypes": [
-      "Impel Down/Revolutionary Army"
+      "Impel Down",
+      "/",
+      "Revolutionary Army"
     ],
     "power": 0,
     "set": "Starter Deck 35: RED/BLACK Sabo"
@@ -93563,7 +93732,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Supernovas/Straw Hat Crew"
+      "Supernovas",
+      "/",
+      "Straw Hat Crew"
     ],
     "power": 6000,
     "set": "Starter Deck 36: YELLOW Eustass\"Captain\"Kid"
@@ -94056,6 +94227,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 5000,
@@ -94616,6 +94788,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 0,
@@ -96004,7 +96177,8 @@
       "Purple"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "Kouzuki Clan",
       "Roger Pirates"
     ],
     "power": 6000,
@@ -96029,7 +96203,8 @@
       "Purple"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "Kouzuki Clan",
       "Roger Pirates"
     ],
     "power": 6000,
@@ -96678,7 +96853,9 @@
       "Black"
     ],
     "subtypes": [
-      "Dressrosa/Revolutionary Army"
+      "Dressrosa",
+      "/",
+      "Revolutionary Army"
     ],
     "power": 6000,
     "set": "Starter Deck 35: RED/BLACK Sabo"
@@ -97546,7 +97723,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Carrying On His Will"
@@ -97570,7 +97748,8 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "Carrying On His Will"
@@ -97968,7 +98147,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Supernovas/Straw Hat Crew"
+      "Supernovas",
+      "/",
+      "Straw Hat Crew"
     ],
     "power": 0,
     "set": "Starter Deck 36: YELLOW Eustass\"Captain\"Kid"
@@ -98518,7 +98699,9 @@
       "Red"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas"
     ],
     "power": 2000,
     "set": "The Azure Sea's Seven"
@@ -98946,6 +99129,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 8000,
@@ -99250,7 +99434,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 5000,
     "set": "The Azure Sea's Seven"
@@ -103624,8 +103809,9 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano/Thriller Bark",
-      "Pirates"
+      "Land of Wano",
+      "/",
+      "Thriller Bark Pirates"
     ],
     "power": 8000,
     "set": "Starter Deck 32: GREEN Roronoa Zoro"
@@ -105538,7 +105724,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas",
+      "Fallen Monk",
+      "Pirates",
+      "Supernovas",
       "Sky Island"
     ],
     "power": 7000,
@@ -108900,7 +109088,8 @@
       "Black"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "The Time of Battle"
@@ -108924,7 +109113,8 @@
       "Black"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 0,
     "set": "The Time of Battle"
@@ -108948,7 +109138,8 @@
       "Black"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "The Time of Battle"
@@ -108972,7 +109163,8 @@
       "Black"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "The Time of Battle"
@@ -110228,7 +110420,8 @@
       "Red"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "Kouzuki Clan",
       "Whitebeard Pirates"
     ],
     "power": 8000,
@@ -115102,6 +115295,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -115200,6 +115394,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Alabasta"
     ],
     "power": 3000,
@@ -115442,6 +115637,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 5000,
@@ -115492,6 +115688,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 1000,
@@ -116294,6 +116491,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 6000,
@@ -116469,6 +116667,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -116569,6 +116768,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 0,
@@ -116693,6 +116893,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 0,
@@ -116917,6 +117118,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -116966,7 +117168,10 @@
       "Green"
     ],
     "subtypes": [
-      "Fallen Monk Pirates Supernovas"
+      "Fallen Monk",
+      "Pirates",
+      "/",
+      "Supernovas"
     ],
     "power": 3000,
     "set": "Starter Deck 2: Worst Generation"
@@ -117016,6 +117221,7 @@
     ],
     "subtypes": [
       "Firetank Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 1000,
@@ -117115,6 +117321,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 3000,
@@ -117189,6 +117396,7 @@
     ],
     "subtypes": [
       "Bonney Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 1000,
@@ -117339,6 +117547,7 @@
     ],
     "subtypes": [
       "On-Air Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 3000,
@@ -117439,6 +117648,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 6000,
@@ -117488,7 +117698,8 @@
       "Green"
     ],
     "subtypes": [
-      "Hawkins Pirates",
+      "Hawkins \\",
+      "Pirates",
       "Supernovas"
     ],
     "power": 6000,
@@ -117588,6 +117799,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "Minks"
     ],
     "power": 3000,
@@ -117638,6 +117850,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 7000,
@@ -117688,7 +117901,9 @@
     ],
     "subtypes": [
       "Drake Pirates",
+      "/",
       "Navy",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -117740,6 +117955,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 0,
@@ -117765,6 +117981,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 0,
@@ -117790,6 +118007,7 @@
     ],
     "subtypes": [
       "Hawkins Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 0,
@@ -117841,6 +118059,7 @@
     ],
     "subtypes": [
       "Baroque Works",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 5000,
@@ -117916,6 +118135,7 @@
     ],
     "subtypes": [
       "Baroque Works",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 6000,
@@ -118016,6 +118236,7 @@
     ],
     "subtypes": [
       "The Seven Warlords of the Sea",
+      "/",
       "Thriller Bark Pirates"
     ],
     "power": 5000,
@@ -118259,7 +118480,9 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "The Seven Warlords of the Sea",
+      "/",
       "The Sun",
       "Pirates"
     ],
@@ -118406,6 +118629,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 1000,
@@ -118806,6 +119030,7 @@
     ],
     "subtypes": [
       "Donquixote Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 7000,
@@ -118856,6 +119081,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 3000,
@@ -118881,6 +119107,7 @@
     ],
     "subtypes": [
       "Buggy's Delivery",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 3000,
@@ -118906,6 +119133,7 @@
     ],
     "subtypes": [
       "Biological Weapon",
+      "/",
       "Navy"
     ],
     "power": 6000,
@@ -118956,6 +119184,7 @@
     ],
     "subtypes": [
       "Kuja Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 1000,
@@ -119106,6 +119335,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 4000,
@@ -119256,6 +119486,7 @@
     ],
     "subtypes": [
       "Baroque Works",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 0,
@@ -119281,6 +119512,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 0,
@@ -119331,6 +119563,7 @@
     ],
     "subtypes": [
       "Kuja Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 0,
@@ -119382,6 +119615,7 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "The Four Emperors"
     ],
     "power": 5000,
@@ -119481,6 +119715,7 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "The Four Emperors"
     ],
     "power": 10000,
@@ -119922,6 +120157,7 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "SMILE"
     ],
     "power": 4000,
@@ -120139,6 +120375,7 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "SMILE"
     ],
     "power": 3000,
@@ -120164,6 +120401,7 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "Smile"
     ],
     "power": 3000,
@@ -120357,7 +120595,9 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "Drake Pirates",
+      "/",
       "Navy"
     ],
     "power": 5000,
@@ -120456,6 +120696,7 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "The Four Emperors"
     ],
     "power": 0,
@@ -120604,7 +120845,9 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "The Four Emperors",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 5000,
@@ -120655,6 +120898,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Neo Navy"
     ],
     "power": 5000,
@@ -120704,6 +120948,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "The Pirates Fest"
     ],
     "power": 3000,
@@ -120777,6 +121022,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Grantesoro"
     ],
     "power": 3000,
@@ -120802,6 +121048,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Grantesoro"
     ],
     "power": 6000,
@@ -120877,6 +121124,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Golden Lion",
       "Pirates"
     ],
@@ -120903,7 +121151,9 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Film",
+      "/",
       "Golden Lion",
       "Pirates"
     ],
@@ -120930,6 +121180,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Neo Navy"
     ],
     "power": 8000,
@@ -120955,6 +121206,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "The Pirates Fest"
     ],
     "power": 10000,
@@ -120980,6 +121232,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Grantesoro"
     ],
     "power": 5000,
@@ -121005,6 +121258,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Neo Navy"
     ],
     "power": 6000,
@@ -121054,6 +121308,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "The Pirates Fest"
     ],
     "power": 0,
@@ -121079,7 +121334,9 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Scientist",
+      "/",
       "Golden Lion",
       "Pirates"
     ],
@@ -121106,6 +121363,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "Golden Lion",
       "Pirates"
     ],
@@ -121132,6 +121390,7 @@
     ],
     "subtypes": [
       "Film",
+      "/",
       "The Pirates Fest"
     ],
     "power": 0,
@@ -122046,6 +122305,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 5000,
@@ -122528,6 +122788,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 8000,
@@ -122553,6 +122814,7 @@
     ],
     "subtypes": [
       "Big Mom Pirates",
+      "/",
       "Homies"
     ],
     "power": 3000,
@@ -122602,6 +122864,7 @@
     ],
     "subtypes": [
       "Big Mom Pirates",
+      "/",
       "Homies"
     ],
     "power": 3000,
@@ -122627,6 +122890,7 @@
     ],
     "subtypes": [
       "Minks",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 5000,
@@ -122652,6 +122916,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 0,
@@ -122701,6 +122966,7 @@
     ],
     "subtypes": [
       "Big Mom Pirates",
+      "/",
       "Homies"
     ],
     "power": 0,
@@ -123185,6 +123451,7 @@
     ],
     "subtypes": [
       "Animal Kingdom Pirates",
+      "/",
       "The Four Emperors"
     ],
     "power": 5000,
@@ -123209,7 +123476,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "/",
+      "Kouzuki Clan"
     ],
     "power": 7000,
     "set": "Starter Deck 9: Yamato"
@@ -123233,7 +123502,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "/",
+      "Kouzuki Clan"
     ],
     "power": 4000,
     "set": "Starter Deck 9: Yamato"
@@ -123330,6 +123601,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 7000,
@@ -123355,6 +123627,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 5000,
@@ -123699,6 +123972,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 2000,
@@ -124230,6 +124504,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "Minks"
     ],
     "power": 5000,
@@ -124570,6 +124845,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -124595,6 +124871,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -124645,6 +124922,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -124670,6 +124948,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -124720,6 +124999,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -124745,6 +125025,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Music"
     ],
     "power": 0,
@@ -124845,6 +125126,7 @@
     ],
     "subtypes": [
       "The Seven Warlords of the Sea",
+      "/",
       "Muggy Kingdom"
     ],
     "power": 4000,
@@ -124895,6 +125177,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Muggy Kingdom"
     ],
     "power": 5000,
@@ -124920,6 +125203,7 @@
     ],
     "subtypes": [
       "Thriller Bark Pirates",
+      "/",
       "Muggy Kingdom"
     ],
     "power": 6000,
@@ -125115,6 +125399,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 4000,
@@ -125480,6 +125765,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 5000,
@@ -125507,6 +125793,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 5000,
@@ -125638,6 +125925,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -125664,6 +125952,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -125742,6 +126031,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 7000,
@@ -125767,6 +126057,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 7000,
@@ -126034,6 +126325,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 6000,
@@ -126059,6 +126351,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 6000,
@@ -126084,6 +126377,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 7000,
@@ -126109,6 +126403,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 7000,
@@ -126567,6 +126862,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 6000,
@@ -126592,6 +126888,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 6000,
@@ -126713,6 +127010,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 0,
@@ -126738,6 +127036,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Punk Hazard"
     ],
     "power": 0,
@@ -126932,6 +127231,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 6000,
@@ -127316,7 +127616,7 @@
       "Black"
     ],
     "subtypes": [
-      "Straw Hat Cre"
+      "Straw Hat Crew"
     ],
     "power": 0,
     "set": "Starter Deck 14: 3D2Y"
@@ -127509,6 +127809,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 8000,
@@ -127825,6 +128126,7 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 4000,
@@ -127900,7 +128202,9 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "The Four Emperors",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 11000,
@@ -128004,7 +128308,9 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 3000,
@@ -128134,6 +128440,7 @@
     ],
     "subtypes": [
       "Baroque Works",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 5000,
@@ -128159,6 +128466,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 5000,
@@ -128259,6 +128567,7 @@
     ],
     "subtypes": [
       "Buggy's Delivery",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 2000,
@@ -128434,6 +128743,7 @@
     ],
     "subtypes": [
       "Kuja Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 6000,
@@ -128509,6 +128819,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 3000,
@@ -129328,6 +129639,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 7000,
@@ -129353,6 +129665,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 5000,
@@ -129379,6 +129692,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 5000,
@@ -129405,6 +129719,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 5000,
@@ -129599,6 +129914,7 @@
     ],
     "subtypes": [
       "Bonney Pirates",
+      "/",
       "Egghead"
     ],
     "power": 3000,
@@ -129624,6 +129940,7 @@
     ],
     "subtypes": [
       "Bonney Pirates",
+      "/",
       "Egghead"
     ],
     "power": 3000,
@@ -129649,6 +129966,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 4000,
@@ -129674,6 +129992,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 4000,
@@ -129747,6 +130066,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Egghead"
     ],
     "power": 2000,
@@ -129772,6 +130092,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Egghead"
     ],
     "power": 2000,
@@ -129797,6 +130118,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 6000,
@@ -129822,6 +130144,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 6000,
@@ -130039,6 +130362,7 @@
     ],
     "subtypes": [
       "Scientist",
+      "/",
       "Egghead"
     ],
     "power": 3000,
@@ -130064,6 +130388,7 @@
     ],
     "subtypes": [
       "Scientist",
+      "/",
       "Egghead"
     ],
     "power": 3000,
@@ -130114,6 +130439,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 6000,
@@ -130139,6 +130465,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 6000,
@@ -130284,6 +130611,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 0,
@@ -130309,6 +130637,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 0,
@@ -130334,6 +130663,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 5000,
@@ -130360,6 +130690,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 5000,
@@ -130386,6 +130717,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 0,
@@ -130411,6 +130743,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 0,
@@ -130461,6 +130794,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 10000,
@@ -130486,6 +130820,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 10000,
@@ -130560,7 +130895,10 @@
       "Blue"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "/",
+      "Kouzuki Clan",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 8000,
@@ -130585,7 +130923,10 @@
       "Blue"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan",
+      "Land of Wano",
+      "/",
+      "Kouzuki Clan",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 8000,
@@ -130951,6 +131292,7 @@
     ],
     "subtypes": [
       "Giant",
+      "/",
       "Whitebeard Pirates",
       "Allies"
     ],
@@ -130977,6 +131319,7 @@
     ],
     "subtypes": [
       "Giant",
+      "/",
       "Whitebeard Pirates",
       "Allies"
     ],
@@ -131053,6 +131396,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 0,
@@ -131150,6 +131494,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 10000,
@@ -131199,7 +131544,9 @@
     ],
     "subtypes": [
       "FILM",
+      "/",
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 2000,
@@ -131224,7 +131571,9 @@
       "Red"
     ],
     "subtypes": [
-      "Animal/Straw Hat Crew"
+      "Animal",
+      "/",
+      "Straw Hat Crew"
     ],
     "power": 2000,
     "set": "Starter Deck 31: RED Monkey.D.Luffy"
@@ -131273,6 +131622,7 @@
     ],
     "subtypes": [
       "Firetank Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 1000,
@@ -131298,6 +131648,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 2000,
@@ -131348,7 +131699,9 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "Minks",
+      "/",
       "Supernovas"
     ],
     "power": 11000,
@@ -131374,7 +131727,9 @@
     ],
     "subtypes": [
       "Drake Pirates",
+      "/",
       "Navy",
+      "/",
       "Supernovas"
     ],
     "power": 5000,
@@ -131399,7 +131754,11 @@
       "Green"
     ],
     "subtypes": [
-      "Supernovas/Navy/Drake Pirates"
+      "Supernovas",
+      "/",
+      "Navy",
+      "/",
+      "Drake Pirates"
     ],
     "power": 5000,
     "set": "Starter Deck 32: GREEN Roronoa Zoro"
@@ -131523,6 +131882,7 @@
     "subtypes": [
       "Former",
       "Baroque Works",
+      "/",
       "Cross Guild"
     ],
     "power": 7000,
@@ -131548,6 +131908,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Cross Guild"
     ],
     "power": 1000,
@@ -131573,6 +131934,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Cross Guild"
     ],
     "power": 1000,
@@ -131646,6 +132008,7 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 4000,
@@ -131815,6 +132178,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Former",
       "Navy"
     ],
@@ -131841,6 +132205,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Giant"
     ],
     "power": 6000,
@@ -131866,6 +132231,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Four Emperors"
     ],
     "power": 8000,
@@ -131916,6 +132282,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 3000,
@@ -131942,6 +132309,7 @@
     "subtypes": [
       "Former",
       "Whitebeard Pirates",
+      "/",
       "Land of Wano"
     ],
     "power": 1000,
@@ -131967,6 +132335,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 5000,
@@ -131991,7 +132360,9 @@
       "Yellow"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "/",
+      "Kouzuki Clan"
     ],
     "power": 7000,
     "set": "Starter Deck 28: GREEN/YELLOW Yamato"
@@ -132040,7 +132411,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132067,7 +132440,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132094,6 +132469,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 4000,
@@ -132119,6 +132495,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 4000,
@@ -132144,6 +132521,7 @@
     ],
     "subtypes": [
       "CP0",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132169,6 +132547,7 @@
     ],
     "subtypes": [
       "CP0",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132194,6 +132573,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132219,6 +132599,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132244,7 +132625,9 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132270,7 +132653,9 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132344,7 +132729,9 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132370,7 +132757,9 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 5000,
@@ -132396,6 +132785,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 1000,
@@ -132421,6 +132811,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 1000,
@@ -132446,6 +132837,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 2000,
@@ -132471,6 +132863,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 2000,
@@ -132496,6 +132889,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 6000,
@@ -132521,6 +132915,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 6000,
@@ -132546,6 +132941,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 2000,
@@ -132571,6 +132967,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 2000,
@@ -132596,7 +132993,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors",
+      "/",
       "Egghead"
     ],
     "power": 0,
@@ -132622,7 +133021,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors",
+      "/",
       "Egghead"
     ],
     "power": 0,
@@ -132648,6 +133049,7 @@
     ],
     "subtypes": [
       "CP0",
+      "/",
       "Egghead"
     ],
     "power": 6000,
@@ -132673,6 +133075,7 @@
     ],
     "subtypes": [
       "CP0",
+      "/",
       "Egghead"
     ],
     "power": 6000,
@@ -132698,6 +133101,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 8000,
@@ -132723,6 +133127,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 8000,
@@ -132748,6 +133153,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 0,
@@ -132773,7 +133179,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors",
+      "/",
       "Egghead"
     ],
     "power": 0,
@@ -132799,6 +133207,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Egghead"
     ],
     "power": 0,
@@ -132825,7 +133234,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Whitebeard Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -132853,7 +133264,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Whitebeard Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -132880,6 +133293,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -132905,6 +133319,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -132930,6 +133345,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 6000,
@@ -132955,6 +133371,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 6000,
@@ -132980,6 +133397,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -133005,6 +133423,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -133078,8 +133497,10 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "The Sun",
       "Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -133105,8 +133526,10 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "The Sun",
       "Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -133228,6 +133651,7 @@
     ],
     "subtypes": [
       "Giant",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 2000,
@@ -133253,6 +133677,7 @@
     ],
     "subtypes": [
       "Giant",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 2000,
@@ -133278,6 +133703,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -133304,6 +133730,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -133330,6 +133757,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 1000,
@@ -133355,6 +133783,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 1000,
@@ -133380,6 +133809,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -133405,6 +133835,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -133430,6 +133861,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -133456,6 +133888,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -133482,6 +133915,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -133508,6 +133942,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -133582,6 +134017,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 0,
@@ -133607,6 +134043,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 0,
@@ -133704,6 +134141,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 6000,
@@ -133753,6 +134191,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "The Four Emperors"
     ],
     "power": 9000,
@@ -133827,6 +134266,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 2000,
@@ -133851,7 +134291,9 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "/",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "Starter Deck 32: GREEN Roronoa Zoro"
@@ -133875,7 +134317,8 @@
       "Green"
     ],
     "subtypes": [
-      "Land of Wano Kouzuki Clan"
+      "Land of Wano",
+      "Kouzuki Clan"
     ],
     "power": 6000,
     "set": "The World's Strongest Warriors"
@@ -133900,6 +134343,7 @@
     ],
     "subtypes": [
       "The Seven Warlords of the Sea",
+      "/",
       "Muggy Kingdom"
     ],
     "power": 7000,
@@ -133950,6 +134394,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas"
     ],
     "power": 2000,
@@ -134167,6 +134612,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 12000,
@@ -134192,6 +134638,7 @@
     ],
     "subtypes": [
       "Minks",
+      "/",
       "Big Mom Pirates"
     ],
     "power": 4000,
@@ -134217,7 +134664,9 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 4000,
@@ -134243,6 +134692,7 @@
     ],
     "subtypes": [
       "Minks",
+      "/",
       "Revolutionary Army"
     ],
     "power": 4000,
@@ -134292,6 +134742,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Dressrosa"
     ],
     "power": 6000,
@@ -134341,7 +134792,9 @@
     ],
     "subtypes": [
       "Beautiful Pirates",
+      "/",
       "Supernovas",
+      "/",
       "Dressrosa"
     ],
     "power": 3000,
@@ -134367,6 +134820,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 6000,
@@ -134392,6 +134846,7 @@
     ],
     "subtypes": [
       "On-Air Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 4000,
@@ -134417,7 +134872,9 @@
     ],
     "subtypes": [
       "Supernovas",
+      "/",
       "Dressrosa",
+      "/",
       "Barto Club"
     ],
     "power": 2000,
@@ -134443,6 +134900,7 @@
     ],
     "subtypes": [
       "Kid Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 7000,
