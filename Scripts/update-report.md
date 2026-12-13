@@ -1,16 +1,16 @@
-# Mise à jour des cartes One Piece — 2026-12-06 16:17 UTC
+# Mise à jour des cartes One Piece — 2026-12-13 22:44 UTC
 
 | | |
 |---|---|
-| Boosters | 3902 cartes |
+| Boosters | 3909 cartes |
 | Starter decks | 626 cartes |
 | Promos | 1082 cartes |
 | DON!! | 187 cartes |
-| Cartes dans OnePieceCards.json | 5633 (avant : 5483) |
-| Nouvelles cartes | 150 |
+| Cartes dans OnePieceCards.json | 5640 (avant : 5633) |
+| Nouvelles cartes | 7 |
 | Cartes disparues de l'API (conservées) | 0 |
 | Cartes ignorées faute d'image | 142 |
-| Sous-types différents | 175 (dont 58 cités dans les textes de cartes, 57 déduits) |
+| Sous-types différents | 171 (dont 58 cités dans les textes de cartes, 55 déduits) |
 | ❌ Erreurs | 0 |
 | ⚠️ Avertissements | 31 |
 
@@ -18,10 +18,10 @@
 
 ### Sous-types peut-être collés (ajoute la partie manquante dans EXTRA_SUBTYPES, ou la valeur dans KEEP_WHOLE si elle est correcte) — 5
 
-- `Giant New Giant Pirate Crew` — 
+- `Giant / New Giant Pirate Crew` — 
+- `Peachbeard Pirates / Blackbeard Pirates Allies` — 
 - `New Fish-Man Pirates` — 
 - `New Giant Pirates` — 
-- `Goa Kingdom Bluejam` — 
 - `The Moon Space` — 
 
 ### Même ID avec deux images différentes (première gardée) — 22
@@ -59,68 +59,66 @@
 - `Promos` — 137 carte(s) : OP07-037, ST11-004, OP02-022_pr1, OP07-076, OP05-037_pr1, P-700, OP09-081, OP01-001, OP09-001, OP10-042, P-011_pr1, ST13-002_pr1, ST13-003, P-035, ST19-002…
 - `DON!!` — 4 carte(s) : don_132, don_169, don_181, don_185
 
-## 🧩 Sous-types déduits (57)
+## 🧩 Sous-types déduits (55)
 
 Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-types connus. À mettre dans KEEP_WHOLE si un découpage est faux.
 
-- **The Four Emperors** — ex : `Animal Kingdom Pirates The Four Emperors`, `The Four Emperors Red-Haired Pirates`, `The Four Emperors Big Mom Pirates`
-- **Biological Weapon** — ex : `Biological Weapon Navy`, `Biological Weapon Punk Hazard`
-- **Hawkins Pirates** — ex : `Animal Kingdom Pirates Hawkins Pirates`, `Hawkins Pirates Supernovas`
-- **Drake Pirates** — ex : `Drake Pirates Navy Supernovas`, `Drake Pirates Navy SWORD`
-- **Beautiful Pirates** — ex : `Beautiful Pirates Supernovas`, `Beautiful Pirates Straw Hat Crew Supernovas`, `Beautiful Pirates Dressrosa`
-- **Arlong Pirates** — ex : `Fish-Man Arlong Pirates`, `Arlong Pirates East Blue`
-- **On-Air Pirates** — ex : `Animal Kingdom Pirates On-Air Pirates`, `On-Air Pirates Supernovas`
-- **Kurozumi Clan** — ex : `Land of Wano Kurozumi Clan`
-- **Barto Club** — ex : `Dressrosa Barto Club`, `Supernovas Barto Club`
-- **Yonta Maria Fleet** — ex : `Dressrosa Yonta Maria Fleet`
-- **Homies** — ex : `Big Mom Pirates Homies`
-- **Plague** — ex : `Animal Kingdom Pirates Plague`
-- **Galley-La Company** — ex : `Galley-La Company Water Seven`
-- **Giant** — ex : `Giant World Government`, `Animal Kingdom Pirates Giant`, `Giant Revolutionary Army`
-- **Kingdom of Prodence** — ex : `Dressrosa Kingdom of Prodence`
-- **Grantesoro** — ex : `FILM Grantesoro`
-- **Jaya** — ex : `Sky Island Shandian Warrior Jaya`, `Animal Sky Island Jaya`, `Monkey Mountain Alliance Jaya`
-- **Seraphim** — ex : `Egghead Seraphim`
-- **Lunarian** — ex : `Animal Kingdom Pirates Lunarian`
-- **Jailer Beast** — ex : `Impel Down Jailer Beast`
-- **Alvida Pirates** — ex : `East Blue Alvida Pirates`
 - **Allies** — ex : `Whitebeard Pirates Allies`, `Giant / Whitebeard Pirates Allies`, `Red-Haired Pirates Allies`
-- **Muggy Kingdom** — ex : `Thriller Bark Pirates Muggy Kingdom`, `Thriller Bark Pirates ODYSSEY Muggy Kingdom`, `The Seven Warlords of the Sea Muggy Kingdom`
-- **Brownbeard Pirates** — ex : `Punk Hazard Brownbeard Pirates`
-- **New Fish-Man Pirates** — ex : `Fish-Man New Fish-Man Pirates`, `Fish-Man Merfolk New Fish-Man Pirates`
-- **Flying Pirates** — ex : `Fish-Man Flying Pirates`
-- **Shipbuilding Town** — ex : `FILM Shipbuilding Town`
-- **Mugiwara Chase** — ex : `FILM Mugiwara Chase`
-- **Asuka Island** — ex : `FILM Asuka Island`
-- **Omatsuri Island** — ex : `FILM Omatsuri Island`
-- **Gasparde Pirates** — ex : `FILM Former Navy Gasparde Pirates`
-- **Trump Pirates** — ex : `FILM Trump Pirates`
-- **Eldoraggo Crew** — ex : `FILM Eldoraggo Crew`
-- **Mecha Island** — ex : `FILM Mecha Island`
-- **Crown Island** — ex : `FILM Crown Island`
 - **Evil Black** — ex : `Evil Black Drum Kingdom`
-- **Island/Supernovas/Straw Hat Crew** — ex : `Fish-Man Island/Supernovas/Straw Hat Crew`
+- **The Four Emperors** — ex : `The Four Emperors Red-Haired Pirates`, `The Four Emperors Whitebeard Pirates`, `The Four Emperors Big Mom Pirates`
+- **Beautiful Pirates** — ex : `Beautiful Pirates Dressrosa`, `Beautiful Pirates Supernovas`
+- **Hawkins Pirates** — ex : `Hawkins Pirates Supernovas`
+- **Barto Club** — ex : `Dressrosa Barto Club`, `FILM Supernovas Barto Club`
 - **Jellyfish Pirates** — ex : `Film Jellyfish Pirates`
+- **Grantesoro** — ex : `FILM Grantesoro`
 - **Buggy's Delivery** — ex : `Buggy's Delivery The Seven Warlords of the Sea`
-- **Kouzuki Clan** — ex : `Land of Wano Kouzuki Clan`, `Land of Wano / Kouzuki Clan`
+- **Biological Weapon** — ex : `Biological Weapon Navy`
+- **Muggy Kingdom** — ex : `The Seven Warlords of the Sea Muggy Kingdom`, `Thriller Bark Pirates Muggy Kingdom`
+- **On-Air Pirates** — ex : `On-Air Pirates Supernovas`
+- **New Fish-Man Pirates** — ex : `Fish-Man Merfolk New Fish-Man Pirates`
+- **Drake Pirates** — ex : `Drake Pirates Navy Supernovas`, `Drake Pirates Navy SWORD`
+- **Jailer Beast** — ex : `Impel Down Jailer Beast`
+- **Kurozumi Clan** — ex : `Land of Wano Kurozumi Clan`
+- **Jaya** — ex : `Sky Island Shandian Warrior Jaya`
+- **Homies** — ex : `Big Mom Pirates Homies`
+- **Kouzuki Clan** — ex : `Land of Wano / Kouzuki Clan`, `Land of Wano Kouzuki Clan`
+- **Arlong Pirates** — ex : `Fish-Man / Arlong Pirates`, `Arlong Pirates / East Blue`, `Fish-Man Arlong Pirates`
 - **Former** — ex : `Former Whitebeard Pirates`, `Former Navy`, `Former Roger Pirates`
-- **Botanist** — ex : `Jaya Botanist`
-- **Peachbeard Pirates** — ex : `Peachbeard Pirates Blackbeard Pirates Allies`
-- **New Giant Pirates** — ex : `Giant Dressrosa New Giant Pirates`, `Giant / Dressrosa / New Giant Pirates`, `Giant / Elbaph / New Giant Pirates`
-- **Pirates** — ex : `Giant / Elbaph / Giant Pirates`, `Giant Elbaph Giant Pirates`, `Barto Club Pirates`
-- **/** — ex : `The Four Emperors /`, `/ The Seven Warlords of the Sea`, `Baroque Works /`
-- **Goa Kingdom Bluejam** — ex : `Goa Kingdom Bluejam Pirates`
+- **New Giant Pirates** — ex : `Giant / Dressrosa / New Giant Pirates`, `Giant / Elbaph / New Giant Pirates`
+- **Giant** — ex : `Giant Thriller Bark Pirates`, `Giant Whitebeard Pirates Allies`, `Giant Revolutionary Army`
+- **/** — ex : `/ Straw Hat Crew`, `Animal /`, `/ The Seven Warlords of the Sea`
+- **Pirates** — ex : `Barto Club Pirates`
 - **The Moon Space** — ex : `The Moon Space Pirates`
-- **Black Cat** — ex : `Black Cat Pirates`
-- **The Sun** — ex : `The Sun Pirates`
-- **Fallen Monk** — ex : `Fallen Monk Pirates`
-- **Golden Lion** — ex : `Golden Lion Pirates`
-- **King of the** — ex : `King of the Pirates`
+- **Yonta Maria Fleet** — ex : `/ Yonta Maria Fleet`
+- **Plague** — ex : `/ Plague`
+- **Galley-La Company** — ex : `Galley-La Company /`
+- **Kingdom of Prodence** — ex : `/ Kingdom of Prodence`
+- **Seraphim** — ex : `/ Seraphim`
+- **Lunarian** — ex : `/ Lunarian`, `Lunarian /`
+- **Shipbuilding Town** — ex : `/ Shipbuilding Town`
+- **Mugiwara Chase** — ex : `/ Mugiwara Chase`
+- **Asuka Island** — ex : `/ Asuka Island`
+- **Omatsuri Island** — ex : `/ Omatsuri Island`
+- **Eldoraggo Crew** — ex : `/ Eldoraggo Crew`
+- **Mecha Island** — ex : `/ Mecha Island`
+- **Crown Island** — ex : `/ Crown Island`
 - **Hot Springs Island** — ex : `/ Hot Springs Island`
 - **Mogaro Kingdom** — ex : `/ Mogaro Kingdom`
 - **Hawkins \** — ex : `Hawkins \ Pirates`
 - **Smile** — ex : `/ Smile`
+- **The Sun** — ex : `The Sun Pirates`
+- **Fallen Monk** — ex : `Fallen Monk Pirates`
+- **Golden Lion** — ex : `Golden Lion Pirates`
+- **King of the** — ex : `King of the Pirates`
+- **Botanist** — ex : `/ Botanist`
+- **Bluejam** — ex : `Bluejam Pirates`, `Goa Kingdom / Bluejam`
+- **Black Cat** — ex : `Black Cat Pirates`, `/ Black Cat`
+- **Alvida** — ex : `Alvida Pirates`, `/ Alvida`
+- **Brownbeard** — ex : `Brownbeard Pirates`, `/ Brownbeard`
+- **Flying** — ex : `Flying Pirates`, `/ Flying`
+- **Trump** — ex : `Trump Pirates`, `/ Trump`
+- **Gasparde** — ex : `Gasparde Pirates`, `/ Gasparde`
 
-## ➕ Nouvelles cartes (150)
+## ➕ Nouvelles cartes (7)
 
-`The Dominance of God` 150
+`The Dominance of God` 7
