@@ -1,4 +1,4 @@
-# Mise à jour des cartes One Piece — 2026-12-13 22:44 UTC
+# Mise à jour des cartes One Piece — 2026-12-20 13:10 UTC
 
 | | |
 |---|---|
@@ -6,8 +6,8 @@
 | Starter decks | 626 cartes |
 | Promos | 1082 cartes |
 | DON!! | 187 cartes |
-| Cartes dans OnePieceCards.json | 5640 (avant : 5633) |
-| Nouvelles cartes | 7 |
+| Cartes dans OnePieceCards.json | 5640 (avant : 5640) |
+| Nouvelles cartes | 0 |
 | Cartes disparues de l'API (conservées) | 0 |
 | Cartes ignorées faute d'image | 142 |
 | Sous-types différents | 171 (dont 58 cités dans les textes de cartes, 55 déduits) |
@@ -65,8 +65,7 @@ Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-ty
 
 - **Allies** — ex : `Whitebeard Pirates Allies`, `Giant / Whitebeard Pirates Allies`, `Red-Haired Pirates Allies`
 - **Evil Black** — ex : `Evil Black Drum Kingdom`
-- **The Four Emperors** — ex : `The Four Emperors Red-Haired Pirates`, `The Four Emperors Whitebeard Pirates`, `The Four Emperors Big Mom Pirates`
-- **Beautiful Pirates** — ex : `Beautiful Pirates Dressrosa`, `Beautiful Pirates Supernovas`
+- **The Four Emperors** — ex : `The Four Emperors Big Mom Pirates`, `The Four Emperors Whitebeard Pirates`, `Blackbeard Pirates The Four Emperors`
 - **Hawkins Pirates** — ex : `Hawkins Pirates Supernovas`
 - **Barto Club** — ex : `Dressrosa Barto Club`, `FILM Supernovas Barto Club`
 - **Jellyfish Pirates** — ex : `Film Jellyfish Pirates`
@@ -77,6 +76,7 @@ Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-ty
 - **On-Air Pirates** — ex : `On-Air Pirates Supernovas`
 - **New Fish-Man Pirates** — ex : `Fish-Man Merfolk New Fish-Man Pirates`
 - **Drake Pirates** — ex : `Drake Pirates Navy Supernovas`, `Drake Pirates Navy SWORD`
+- **Beautiful Pirates** — ex : `Beautiful Pirates Supernovas`
 - **Jailer Beast** — ex : `Impel Down Jailer Beast`
 - **Kurozumi Clan** — ex : `Land of Wano Kurozumi Clan`
 - **Jaya** — ex : `Sky Island Shandian Warrior Jaya`
@@ -85,9 +85,9 @@ Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-ty
 - **Arlong Pirates** — ex : `Fish-Man / Arlong Pirates`, `Arlong Pirates / East Blue`, `Fish-Man Arlong Pirates`
 - **Former** — ex : `Former Whitebeard Pirates`, `Former Navy`, `Former Roger Pirates`
 - **New Giant Pirates** — ex : `Giant / Dressrosa / New Giant Pirates`, `Giant / Elbaph / New Giant Pirates`
-- **Giant** — ex : `Giant Thriller Bark Pirates`, `Giant Whitebeard Pirates Allies`, `Giant Revolutionary Army`
 - **/** — ex : `/ Straw Hat Crew`, `Animal /`, `/ The Seven Warlords of the Sea`
 - **Pirates** — ex : `Barto Club Pirates`
+- **Giant** — ex : `Giant Thriller Bark Pirates`, `Giant Elbaph`, `Giant World Government`
 - **The Moon Space** — ex : `The Moon Space Pirates`
 - **Yonta Maria Fleet** — ex : `/ Yonta Maria Fleet`
 - **Plague** — ex : `/ Plague`
@@ -118,7 +118,3 @@ Jamais cités seuls ni dans un texte de carte : trouvés en retirant les sous-ty
 - **Flying** — ex : `Flying Pirates`, `/ Flying`
 - **Trump** — ex : `Trump Pirates`, `/ Trump`
 - **Gasparde** — ex : `Gasparde Pirates`, `/ Gasparde`
-
-## ➕ Nouvelles cartes (7)
-
-`The Dominance of God` 7

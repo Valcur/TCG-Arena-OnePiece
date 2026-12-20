@@ -8926,7 +8926,11 @@
     "colors": [
       "Blue"
     ],
-    "subtypes": [],
+    "subtypes": [
+      "The Four Emperors",
+      "/",
+      "Cross Guild"
+    ],
     "power": 8000,
     "set": "The World's Strongest Warriors"
   },
@@ -20459,6 +20463,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Egghead"
     ],
     "power": 7000,
@@ -82897,6 +82902,7 @@
     ],
     "subtypes": [
       "Beautiful Pirates",
+      "/",
       "Dressrosa"
     ],
     "power": 6000,
@@ -108416,6 +108422,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 2000,
@@ -108465,6 +108472,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 10000,
@@ -108538,6 +108546,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Red-Haired Pirates"
     ],
     "power": 5000,
@@ -108636,6 +108645,7 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 2000,
@@ -108806,6 +108816,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -108831,6 +108842,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -108881,6 +108893,7 @@
     ],
     "subtypes": [
       "Giant",
+      "/",
       "Whitebeard Pirates",
       "Allies"
     ],
@@ -108955,6 +108968,7 @@
     ],
     "subtypes": [
       "The Four Emperors",
+      "/",
       "Whitebeard Pirates"
     ],
     "power": 0,
@@ -109029,6 +109043,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 5000,
@@ -109056,6 +109071,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 5000,
@@ -109082,8 +109098,10 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "The Sun",
       "Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 3000,
@@ -109158,6 +109176,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 4000,
@@ -109183,6 +109202,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 4000,
@@ -109208,8 +109228,10 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "The Sun",
       "Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -109283,6 +109305,7 @@
     ],
     "subtypes": [
       "Heart Pirates",
+      "/",
       "Supernovas"
     ],
     "power": 9000,
@@ -109308,6 +109331,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 5000,
@@ -109333,7 +109357,9 @@
     ],
     "subtypes": [
       "Kuja Pirates",
+      "/",
       "The Seven Warlords of the Sea",
+      "/",
       "Impel Down"
     ],
     "power": 9000,
@@ -109359,7 +109385,9 @@
     ],
     "subtypes": [
       "Kuja Pirates",
+      "/",
       "The Seven Warlords of the Sea",
+      "/",
       "Impel Down"
     ],
     "power": 9000,
@@ -109385,6 +109413,7 @@
     ],
     "subtypes": [
       "Giant",
+      "/",
       "Revolutionary Army"
     ],
     "power": 5000,
@@ -109410,6 +109439,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -109435,6 +109465,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -109484,6 +109515,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -109510,6 +109542,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -109536,6 +109569,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -109561,6 +109595,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -109586,6 +109621,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -109611,6 +109647,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 5000,
@@ -109637,6 +109674,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 5000,
@@ -109687,6 +109725,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Dressrosa"
     ],
     "power": 1000,
@@ -109712,6 +109751,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -109737,6 +109777,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -109763,8 +109804,10 @@
     ],
     "subtypes": [
       "Fish-Man",
+      "/",
       "The Sun",
       "Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -109790,6 +109833,7 @@
     ],
     "subtypes": [
       "Donquixote Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -109815,6 +109859,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -109840,6 +109885,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 6000,
@@ -109865,6 +109911,7 @@
     ],
     "subtypes": [
       "Whitebeard Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -109938,6 +109985,7 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Impel Down"
     ],
     "power": 3000,
@@ -109963,7 +110011,9 @@
     ],
     "subtypes": [
       "Straw Hat Crew",
+      "/",
       "Supernovas",
+      "/",
       "Dressrosa"
     ],
     "power": 9000,
@@ -109989,6 +110039,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -110015,6 +110066,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -110041,6 +110093,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -110067,6 +110120,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -110093,6 +110147,7 @@
     ],
     "subtypes": [
       "Impel Down",
+      "/",
       "Former",
       "Baroque Works"
     ],
@@ -110167,6 +110222,7 @@
     ],
     "subtypes": [
       "Buggy Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 0,
@@ -110290,6 +110346,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110315,6 +110372,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110340,6 +110398,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110389,6 +110448,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110414,6 +110474,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110439,6 +110500,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110560,6 +110622,7 @@
     ],
     "subtypes": [
       "Donquixote Pirates",
+      "/",
       "Navy"
     ],
     "power": 1000,
@@ -110633,6 +110696,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110658,6 +110722,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110683,6 +110748,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 8000,
@@ -110756,6 +110822,7 @@
     ],
     "subtypes": [
       "Navy",
+      "/",
       "Admiral"
     ],
     "power": 0,
@@ -110959,6 +111026,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 6000,
@@ -110984,6 +111052,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "The Akazaya Nine"
     ],
     "power": 6000,
@@ -111009,6 +111078,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Kouzuki Clan"
     ],
     "power": 6000,
@@ -111034,6 +111104,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Kouzuki Clan"
     ],
     "power": 0,
@@ -111085,6 +111156,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Kouzuki Clan"
     ],
     "power": 6000,
@@ -111110,6 +111182,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 9000,
@@ -111207,7 +111280,9 @@
     ],
     "subtypes": [
       "Animal",
+      "/",
       "Land of Wano",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 4000,
@@ -111233,6 +111308,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Straw Hat Crew"
     ],
     "power": 2000,
@@ -111284,6 +111360,7 @@
     ],
     "subtypes": [
       "Revolutionary Army",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 4000,
@@ -111309,6 +111386,7 @@
     ],
     "subtypes": [
       "Land of Wano",
+      "/",
       "Spade Pirates"
     ],
     "power": 5000,
@@ -111552,6 +111630,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -111601,6 +111680,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 3000,
@@ -111626,6 +111706,7 @@
     ],
     "subtypes": [
       "The Seven Warlords of the Sea",
+      "/",
       "Thriller Bark Pirates"
     ],
     "power": 7000,
@@ -111651,7 +111732,9 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Giant",
+      "/",
       "Impel Down"
     ],
     "power": 5000,
@@ -111701,6 +111784,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 8000,
@@ -111776,6 +111860,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "Impel Down"
     ],
     "power": 2000,
@@ -111897,6 +111982,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 0,
@@ -111922,6 +112008,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 0,
@@ -111947,6 +112034,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 0,
@@ -111972,6 +112060,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 0,
@@ -112045,6 +112134,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 10000,
@@ -112070,6 +112160,7 @@
     ],
     "subtypes": [
       "Blackbeard Pirates",
+      "/",
       "The Seven Warlords of the Sea"
     ],
     "power": 10000,
